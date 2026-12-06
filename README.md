@@ -30,6 +30,7 @@
 | ------- |
 | [0131-palindrome-partitioning](https://github.com/aman70289/Leetcode-Solution/tree/master/0131-palindrome-partitioning) |
 | [1312-minimum-insertion-steps-to-make-a-string-palindrome](https://github.com/aman70289/Leetcode-Solution/tree/master/1312-minimum-insertion-steps-to-make-a-string-palindrome) |
+| [1328-break-a-palindrome](https://github.com/aman70289/Leetcode-Solution/tree/master/1328-break-a-palindrome) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/aman70289/Leetcode-Solution/tree/master/2011-final-value-of-variable-after-performing-operations) |
 ## Dynamic Programming
 |  |
@@ -101,4 +102,8 @@
 | ------- |
 | [1094-car-pooling](https://github.com/aman70289/Leetcode-Solution/tree/master/1094-car-pooling) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/aman70289/Leetcode-Solution/tree/master/2011-final-value-of-variable-after-performing-operations) |
+## Greedy
+|  |
+| ------- |
+| [1328-break-a-palindrome](https://github.com/aman70289/Leetcode-Solution/tree/master/1328-break-a-palindrome) |
 <!---LeetCode Topics End-->
