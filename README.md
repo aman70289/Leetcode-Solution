@@ -10,6 +10,7 @@
 | [0930-binary-subarrays-with-sum](https://github.com/aman70289/Leetcode-Solution/tree/master/0930-binary-subarrays-with-sum) |
 | [1094-car-pooling](https://github.com/aman70289/Leetcode-Solution/tree/master/1094-car-pooling) |
 | [1413-minimum-value-to-get-positive-step-by-step-sum](https://github.com/aman70289/Leetcode-Solution/tree/master/1413-minimum-value-to-get-positive-step-by-step-sum) |
+| [1578-minimum-time-to-make-rope-colorful](https://github.com/aman70289/Leetcode-Solution/tree/master/1578-minimum-time-to-make-rope-colorful) |
 | [1588-sum-of-all-odd-length-subarrays](https://github.com/aman70289/Leetcode-Solution/tree/master/1588-sum-of-all-odd-length-subarrays) |
 | [1732-find-the-highest-altitude](https://github.com/aman70289/Leetcode-Solution/tree/master/1732-find-the-highest-altitude) |
 | [1893-check-if-all-the-integers-in-a-range-are-covered](https://github.com/aman70289/Leetcode-Solution/tree/master/1893-check-if-all-the-integers-in-a-range-are-covered) |
@@ -31,6 +32,7 @@
 | [0131-palindrome-partitioning](https://github.com/aman70289/Leetcode-Solution/tree/master/0131-palindrome-partitioning) |
 | [1312-minimum-insertion-steps-to-make-a-string-palindrome](https://github.com/aman70289/Leetcode-Solution/tree/master/1312-minimum-insertion-steps-to-make-a-string-palindrome) |
 | [1328-break-a-palindrome](https://github.com/aman70289/Leetcode-Solution/tree/master/1328-break-a-palindrome) |
+| [1578-minimum-time-to-make-rope-colorful](https://github.com/aman70289/Leetcode-Solution/tree/master/1578-minimum-time-to-make-rope-colorful) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/aman70289/Leetcode-Solution/tree/master/2011-final-value-of-variable-after-performing-operations) |
 ## Dynamic Programming
 |  |
@@ -39,6 +41,7 @@
 | [0063-unique-paths-ii](https://github.com/aman70289/Leetcode-Solution/tree/master/0063-unique-paths-ii) |
 | [0131-palindrome-partitioning](https://github.com/aman70289/Leetcode-Solution/tree/master/0131-palindrome-partitioning) |
 | [1312-minimum-insertion-steps-to-make-a-string-palindrome](https://github.com/aman70289/Leetcode-Solution/tree/master/1312-minimum-insertion-steps-to-make-a-string-palindrome) |
+| [1578-minimum-time-to-make-rope-colorful](https://github.com/aman70289/Leetcode-Solution/tree/master/1578-minimum-time-to-make-rope-colorful) |
 ## Backtracking
 |  |
 | ------- |
@@ -108,4 +111,5 @@
 | ------- |
 | [0991-broken-calculator](https://github.com/aman70289/Leetcode-Solution/tree/master/0991-broken-calculator) |
 | [1328-break-a-palindrome](https://github.com/aman70289/Leetcode-Solution/tree/master/1328-break-a-palindrome) |
+| [1578-minimum-time-to-make-rope-colorful](https://github.com/aman70289/Leetcode-Solution/tree/master/1578-minimum-time-to-make-rope-colorful) |
 <!---LeetCode Topics End-->
