@@ -13,6 +13,7 @@
 | [1578-minimum-time-to-make-rope-colorful](https://github.com/aman70289/Leetcode-Solution/tree/master/1578-minimum-time-to-make-rope-colorful) |
 | [1588-sum-of-all-odd-length-subarrays](https://github.com/aman70289/Leetcode-Solution/tree/master/1588-sum-of-all-odd-length-subarrays) |
 | [1732-find-the-highest-altitude](https://github.com/aman70289/Leetcode-Solution/tree/master/1732-find-the-highest-altitude) |
+| [1833-maximum-ice-cream-bars](https://github.com/aman70289/Leetcode-Solution/tree/master/1833-maximum-ice-cream-bars) |
 | [1893-check-if-all-the-integers-in-a-range-are-covered](https://github.com/aman70289/Leetcode-Solution/tree/master/1893-check-if-all-the-integers-in-a-range-are-covered) |
 | [1991-find-the-middle-index-in-array](https://github.com/aman70289/Leetcode-Solution/tree/master/1991-find-the-middle-index-in-array) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/aman70289/Leetcode-Solution/tree/master/2011-final-value-of-variable-after-performing-operations) |
@@ -104,6 +105,7 @@
 |  |
 | ------- |
 | [1094-car-pooling](https://github.com/aman70289/Leetcode-Solution/tree/master/1094-car-pooling) |
+| [1833-maximum-ice-cream-bars](https://github.com/aman70289/Leetcode-Solution/tree/master/1833-maximum-ice-cream-bars) |
 | [2279-maximum-bags-with-full-capacity-of-rocks](https://github.com/aman70289/Leetcode-Solution/tree/master/2279-maximum-bags-with-full-capacity-of-rocks) |
 ## Heap (Priority Queue)
 |  |
@@ -121,6 +123,7 @@
 | [1323-maximum-69-number](https://github.com/aman70289/Leetcode-Solution/tree/master/1323-maximum-69-number) |
 | [1328-break-a-palindrome](https://github.com/aman70289/Leetcode-Solution/tree/master/1328-break-a-palindrome) |
 | [1578-minimum-time-to-make-rope-colorful](https://github.com/aman70289/Leetcode-Solution/tree/master/1578-minimum-time-to-make-rope-colorful) |
+| [1833-maximum-ice-cream-bars](https://github.com/aman70289/Leetcode-Solution/tree/master/1833-maximum-ice-cream-bars) |
 | [2131-longest-palindrome-by-concatenating-two-letter-words](https://github.com/aman70289/Leetcode-Solution/tree/master/2131-longest-palindrome-by-concatenating-two-letter-words) |
 | [2244-minimum-rounds-to-complete-all-tasks](https://github.com/aman70289/Leetcode-Solution/tree/master/2244-minimum-rounds-to-complete-all-tasks) |
 | [2279-maximum-bags-with-full-capacity-of-rocks](https://github.com/aman70289/Leetcode-Solution/tree/master/2279-maximum-bags-with-full-capacity-of-rocks) |
@@ -129,4 +132,8 @@
 | ------- |
 | [2131-longest-palindrome-by-concatenating-two-letter-words](https://github.com/aman70289/Leetcode-Solution/tree/master/2131-longest-palindrome-by-concatenating-two-letter-words) |
 | [2244-minimum-rounds-to-complete-all-tasks](https://github.com/aman70289/Leetcode-Solution/tree/master/2244-minimum-rounds-to-complete-all-tasks) |
+## Counting Sort
+|  |
+| ------- |
+| [1833-maximum-ice-cream-bars](https://github.com/aman70289/Leetcode-Solution/tree/master/1833-maximum-ice-cream-bars) |
 <!---LeetCode Topics End-->
