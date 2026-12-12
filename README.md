@@ -32,6 +32,7 @@
 | [1893-check-if-all-the-integers-in-a-range-are-covered](https://github.com/aman70289/Leetcode-Solution/tree/master/1893-check-if-all-the-integers-in-a-range-are-covered) |
 | [2131-longest-palindrome-by-concatenating-two-letter-words](https://github.com/aman70289/Leetcode-Solution/tree/master/2131-longest-palindrome-by-concatenating-two-letter-words) |
 | [2244-minimum-rounds-to-complete-all-tasks](https://github.com/aman70289/Leetcode-Solution/tree/master/2244-minimum-rounds-to-complete-all-tasks) |
+| [2405-optimal-partition-of-string](https://github.com/aman70289/Leetcode-Solution/tree/master/2405-optimal-partition-of-string) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/aman70289/Leetcode-Solution/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 ## String
 |  |
@@ -42,6 +43,7 @@
 | [1578-minimum-time-to-make-rope-colorful](https://github.com/aman70289/Leetcode-Solution/tree/master/1578-minimum-time-to-make-rope-colorful) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/aman70289/Leetcode-Solution/tree/master/2011-final-value-of-variable-after-performing-operations) |
 | [2131-longest-palindrome-by-concatenating-two-letter-words](https://github.com/aman70289/Leetcode-Solution/tree/master/2131-longest-palindrome-by-concatenating-two-letter-words) |
+| [2405-optimal-partition-of-string](https://github.com/aman70289/Leetcode-Solution/tree/master/2405-optimal-partition-of-string) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -129,6 +131,7 @@
 | [2131-longest-palindrome-by-concatenating-two-letter-words](https://github.com/aman70289/Leetcode-Solution/tree/master/2131-longest-palindrome-by-concatenating-two-letter-words) |
 | [2244-minimum-rounds-to-complete-all-tasks](https://github.com/aman70289/Leetcode-Solution/tree/master/2244-minimum-rounds-to-complete-all-tasks) |
 | [2279-maximum-bags-with-full-capacity-of-rocks](https://github.com/aman70289/Leetcode-Solution/tree/master/2279-maximum-bags-with-full-capacity-of-rocks) |
+| [2405-optimal-partition-of-string](https://github.com/aman70289/Leetcode-Solution/tree/master/2405-optimal-partition-of-string) |
 ## Counting
 |  |
 | ------- |
