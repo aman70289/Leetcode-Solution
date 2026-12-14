@@ -21,6 +21,7 @@
 | [2131-longest-palindrome-by-concatenating-two-letter-words](https://github.com/aman70289/Leetcode-Solution/tree/master/2131-longest-palindrome-by-concatenating-two-letter-words) |
 | [2244-minimum-rounds-to-complete-all-tasks](https://github.com/aman70289/Leetcode-Solution/tree/master/2244-minimum-rounds-to-complete-all-tasks) |
 | [2279-maximum-bags-with-full-capacity-of-rocks](https://github.com/aman70289/Leetcode-Solution/tree/master/2279-maximum-bags-with-full-capacity-of-rocks) |
+| [2366-minimum-replacements-to-sort-the-array](https://github.com/aman70289/Leetcode-Solution/tree/master/2366-minimum-replacements-to-sort-the-array) |
 | [2574-left-and-right-sum-differences](https://github.com/aman70289/Leetcode-Solution/tree/master/2574-left-and-right-sum-differences) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/aman70289/Leetcode-Solution/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 ## Hash Table
@@ -64,6 +65,7 @@
 | [0991-broken-calculator](https://github.com/aman70289/Leetcode-Solution/tree/master/0991-broken-calculator) |
 | [1323-maximum-69-number](https://github.com/aman70289/Leetcode-Solution/tree/master/1323-maximum-69-number) |
 | [1588-sum-of-all-odd-length-subarrays](https://github.com/aman70289/Leetcode-Solution/tree/master/1588-sum-of-all-odd-length-subarrays) |
+| [2366-minimum-replacements-to-sort-the-array](https://github.com/aman70289/Leetcode-Solution/tree/master/2366-minimum-replacements-to-sort-the-array) |
 ## Combinatorics
 |  |
 | ------- |
@@ -131,6 +133,7 @@
 | [2131-longest-palindrome-by-concatenating-two-letter-words](https://github.com/aman70289/Leetcode-Solution/tree/master/2131-longest-palindrome-by-concatenating-two-letter-words) |
 | [2244-minimum-rounds-to-complete-all-tasks](https://github.com/aman70289/Leetcode-Solution/tree/master/2244-minimum-rounds-to-complete-all-tasks) |
 | [2279-maximum-bags-with-full-capacity-of-rocks](https://github.com/aman70289/Leetcode-Solution/tree/master/2279-maximum-bags-with-full-capacity-of-rocks) |
+| [2366-minimum-replacements-to-sort-the-array](https://github.com/aman70289/Leetcode-Solution/tree/master/2366-minimum-replacements-to-sort-the-array) |
 | [2405-optimal-partition-of-string](https://github.com/aman70289/Leetcode-Solution/tree/master/2405-optimal-partition-of-string) |
 ## Counting
 |  |
