@@ -26,6 +26,7 @@
 | [2279-maximum-bags-with-full-capacity-of-rocks](https://github.com/aman70289/Leetcode-Solution/tree/master/2279-maximum-bags-with-full-capacity-of-rocks) |
 | [2366-minimum-replacements-to-sort-the-array](https://github.com/aman70289/Leetcode-Solution/tree/master/2366-minimum-replacements-to-sort-the-array) |
 | [2574-left-and-right-sum-differences](https://github.com/aman70289/Leetcode-Solution/tree/master/2574-left-and-right-sum-differences) |
+| [2870-minimum-number-of-operations-to-make-array-empty](https://github.com/aman70289/Leetcode-Solution/tree/master/2870-minimum-number-of-operations-to-make-array-empty) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/aman70289/Leetcode-Solution/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 ## Hash Table
 |  |
@@ -37,6 +38,7 @@
 | [2131-longest-palindrome-by-concatenating-two-letter-words](https://github.com/aman70289/Leetcode-Solution/tree/master/2131-longest-palindrome-by-concatenating-two-letter-words) |
 | [2244-minimum-rounds-to-complete-all-tasks](https://github.com/aman70289/Leetcode-Solution/tree/master/2244-minimum-rounds-to-complete-all-tasks) |
 | [2405-optimal-partition-of-string](https://github.com/aman70289/Leetcode-Solution/tree/master/2405-optimal-partition-of-string) |
+| [2870-minimum-number-of-operations-to-make-array-empty](https://github.com/aman70289/Leetcode-Solution/tree/master/2870-minimum-number-of-operations-to-make-array-empty) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/aman70289/Leetcode-Solution/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 ## String
 |  |
@@ -145,11 +147,13 @@
 | [2279-maximum-bags-with-full-capacity-of-rocks](https://github.com/aman70289/Leetcode-Solution/tree/master/2279-maximum-bags-with-full-capacity-of-rocks) |
 | [2366-minimum-replacements-to-sort-the-array](https://github.com/aman70289/Leetcode-Solution/tree/master/2366-minimum-replacements-to-sort-the-array) |
 | [2405-optimal-partition-of-string](https://github.com/aman70289/Leetcode-Solution/tree/master/2405-optimal-partition-of-string) |
+| [2870-minimum-number-of-operations-to-make-array-empty](https://github.com/aman70289/Leetcode-Solution/tree/master/2870-minimum-number-of-operations-to-make-array-empty) |
 ## Counting
 |  |
 | ------- |
 | [2131-longest-palindrome-by-concatenating-two-letter-words](https://github.com/aman70289/Leetcode-Solution/tree/master/2131-longest-palindrome-by-concatenating-two-letter-words) |
 | [2244-minimum-rounds-to-complete-all-tasks](https://github.com/aman70289/Leetcode-Solution/tree/master/2244-minimum-rounds-to-complete-all-tasks) |
+| [2870-minimum-number-of-operations-to-make-array-empty](https://github.com/aman70289/Leetcode-Solution/tree/master/2870-minimum-number-of-operations-to-make-array-empty) |
 ## Counting Sort
 |  |
 | ------- |
