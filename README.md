@@ -11,6 +11,7 @@
 | [0930-binary-subarrays-with-sum](https://github.com/aman70289/Leetcode-Solution/tree/master/0930-binary-subarrays-with-sum) |
 | [1094-car-pooling](https://github.com/aman70289/Leetcode-Solution/tree/master/1094-car-pooling) |
 | [1413-minimum-value-to-get-positive-step-by-step-sum](https://github.com/aman70289/Leetcode-Solution/tree/master/1413-minimum-value-to-get-positive-step-by-step-sum) |
+| [1481-least-number-of-unique-integers-after-k-removals](https://github.com/aman70289/Leetcode-Solution/tree/master/1481-least-number-of-unique-integers-after-k-removals) |
 | [1561-maximum-number-of-coins-you-can-get](https://github.com/aman70289/Leetcode-Solution/tree/master/1561-maximum-number-of-coins-you-can-get) |
 | [1578-minimum-time-to-make-rope-colorful](https://github.com/aman70289/Leetcode-Solution/tree/master/1578-minimum-time-to-make-rope-colorful) |
 | [1588-sum-of-all-odd-length-subarrays](https://github.com/aman70289/Leetcode-Solution/tree/master/1588-sum-of-all-odd-length-subarrays) |
@@ -35,6 +36,7 @@
 | [0001-two-sum](https://github.com/aman70289/Leetcode-Solution/tree/master/0001-two-sum) |
 | [0560-subarray-sum-equals-k](https://github.com/aman70289/Leetcode-Solution/tree/master/0560-subarray-sum-equals-k) |
 | [0930-binary-subarrays-with-sum](https://github.com/aman70289/Leetcode-Solution/tree/master/0930-binary-subarrays-with-sum) |
+| [1481-least-number-of-unique-integers-after-k-removals](https://github.com/aman70289/Leetcode-Solution/tree/master/1481-least-number-of-unique-integers-after-k-removals) |
 | [1893-check-if-all-the-integers-in-a-range-are-covered](https://github.com/aman70289/Leetcode-Solution/tree/master/1893-check-if-all-the-integers-in-a-range-are-covered) |
 | [2131-longest-palindrome-by-concatenating-two-letter-words](https://github.com/aman70289/Leetcode-Solution/tree/master/2131-longest-palindrome-by-concatenating-two-letter-words) |
 | [2244-minimum-rounds-to-complete-all-tasks](https://github.com/aman70289/Leetcode-Solution/tree/master/2244-minimum-rounds-to-complete-all-tasks) |
@@ -118,6 +120,7 @@
 |  |
 | ------- |
 | [1094-car-pooling](https://github.com/aman70289/Leetcode-Solution/tree/master/1094-car-pooling) |
+| [1481-least-number-of-unique-integers-after-k-removals](https://github.com/aman70289/Leetcode-Solution/tree/master/1481-least-number-of-unique-integers-after-k-removals) |
 | [1561-maximum-number-of-coins-you-can-get](https://github.com/aman70289/Leetcode-Solution/tree/master/1561-maximum-number-of-coins-you-can-get) |
 | [1833-maximum-ice-cream-bars](https://github.com/aman70289/Leetcode-Solution/tree/master/1833-maximum-ice-cream-bars) |
 | [1846-maximum-element-after-decreasing-and-rearranging](https://github.com/aman70289/Leetcode-Solution/tree/master/1846-maximum-element-after-decreasing-and-rearranging) |
@@ -140,6 +143,7 @@
 | [0991-broken-calculator](https://github.com/aman70289/Leetcode-Solution/tree/master/0991-broken-calculator) |
 | [1323-maximum-69-number](https://github.com/aman70289/Leetcode-Solution/tree/master/1323-maximum-69-number) |
 | [1328-break-a-palindrome](https://github.com/aman70289/Leetcode-Solution/tree/master/1328-break-a-palindrome) |
+| [1481-least-number-of-unique-integers-after-k-removals](https://github.com/aman70289/Leetcode-Solution/tree/master/1481-least-number-of-unique-integers-after-k-removals) |
 | [1561-maximum-number-of-coins-you-can-get](https://github.com/aman70289/Leetcode-Solution/tree/master/1561-maximum-number-of-coins-you-can-get) |
 | [1578-minimum-time-to-make-rope-colorful](https://github.com/aman70289/Leetcode-Solution/tree/master/1578-minimum-time-to-make-rope-colorful) |
 | [1833-maximum-ice-cream-bars](https://github.com/aman70289/Leetcode-Solution/tree/master/1833-maximum-ice-cream-bars) |
@@ -155,6 +159,7 @@
 ## Counting
 |  |
 | ------- |
+| [1481-least-number-of-unique-integers-after-k-removals](https://github.com/aman70289/Leetcode-Solution/tree/master/1481-least-number-of-unique-integers-after-k-removals) |
 | [2131-longest-palindrome-by-concatenating-two-letter-words](https://github.com/aman70289/Leetcode-Solution/tree/master/2131-longest-palindrome-by-concatenating-two-letter-words) |
 | [2244-minimum-rounds-to-complete-all-tasks](https://github.com/aman70289/Leetcode-Solution/tree/master/2244-minimum-rounds-to-complete-all-tasks) |
 | [2870-minimum-number-of-operations-to-make-array-empty](https://github.com/aman70289/Leetcode-Solution/tree/master/2870-minimum-number-of-operations-to-make-array-empty) |
