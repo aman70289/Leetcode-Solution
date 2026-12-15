@@ -11,6 +11,7 @@
 | [0930-binary-subarrays-with-sum](https://github.com/aman70289/Leetcode-Solution/tree/master/0930-binary-subarrays-with-sum) |
 | [1094-car-pooling](https://github.com/aman70289/Leetcode-Solution/tree/master/1094-car-pooling) |
 | [1413-minimum-value-to-get-positive-step-by-step-sum](https://github.com/aman70289/Leetcode-Solution/tree/master/1413-minimum-value-to-get-positive-step-by-step-sum) |
+| [1561-maximum-number-of-coins-you-can-get](https://github.com/aman70289/Leetcode-Solution/tree/master/1561-maximum-number-of-coins-you-can-get) |
 | [1578-minimum-time-to-make-rope-colorful](https://github.com/aman70289/Leetcode-Solution/tree/master/1578-minimum-time-to-make-rope-colorful) |
 | [1588-sum-of-all-odd-length-subarrays](https://github.com/aman70289/Leetcode-Solution/tree/master/1588-sum-of-all-odd-length-subarrays) |
 | [1732-find-the-highest-altitude](https://github.com/aman70289/Leetcode-Solution/tree/master/1732-find-the-highest-altitude) |
@@ -66,6 +67,7 @@
 | [0633-sum-of-square-numbers](https://github.com/aman70289/Leetcode-Solution/tree/master/0633-sum-of-square-numbers) |
 | [0991-broken-calculator](https://github.com/aman70289/Leetcode-Solution/tree/master/0991-broken-calculator) |
 | [1323-maximum-69-number](https://github.com/aman70289/Leetcode-Solution/tree/master/1323-maximum-69-number) |
+| [1561-maximum-number-of-coins-you-can-get](https://github.com/aman70289/Leetcode-Solution/tree/master/1561-maximum-number-of-coins-you-can-get) |
 | [1588-sum-of-all-odd-length-subarrays](https://github.com/aman70289/Leetcode-Solution/tree/master/1588-sum-of-all-odd-length-subarrays) |
 | [2366-minimum-replacements-to-sort-the-array](https://github.com/aman70289/Leetcode-Solution/tree/master/2366-minimum-replacements-to-sort-the-array) |
 ## Combinatorics
@@ -112,6 +114,7 @@
 |  |
 | ------- |
 | [1094-car-pooling](https://github.com/aman70289/Leetcode-Solution/tree/master/1094-car-pooling) |
+| [1561-maximum-number-of-coins-you-can-get](https://github.com/aman70289/Leetcode-Solution/tree/master/1561-maximum-number-of-coins-you-can-get) |
 | [1833-maximum-ice-cream-bars](https://github.com/aman70289/Leetcode-Solution/tree/master/1833-maximum-ice-cream-bars) |
 | [1846-maximum-element-after-decreasing-and-rearranging](https://github.com/aman70289/Leetcode-Solution/tree/master/1846-maximum-element-after-decreasing-and-rearranging) |
 | [1921-eliminate-maximum-number-of-monsters](https://github.com/aman70289/Leetcode-Solution/tree/master/1921-eliminate-maximum-number-of-monsters) |
@@ -132,6 +135,7 @@
 | [0991-broken-calculator](https://github.com/aman70289/Leetcode-Solution/tree/master/0991-broken-calculator) |
 | [1323-maximum-69-number](https://github.com/aman70289/Leetcode-Solution/tree/master/1323-maximum-69-number) |
 | [1328-break-a-palindrome](https://github.com/aman70289/Leetcode-Solution/tree/master/1328-break-a-palindrome) |
+| [1561-maximum-number-of-coins-you-can-get](https://github.com/aman70289/Leetcode-Solution/tree/master/1561-maximum-number-of-coins-you-can-get) |
 | [1578-minimum-time-to-make-rope-colorful](https://github.com/aman70289/Leetcode-Solution/tree/master/1578-minimum-time-to-make-rope-colorful) |
 | [1833-maximum-ice-cream-bars](https://github.com/aman70289/Leetcode-Solution/tree/master/1833-maximum-ice-cream-bars) |
 | [1846-maximum-element-after-decreasing-and-rearranging](https://github.com/aman70289/Leetcode-Solution/tree/master/1846-maximum-element-after-decreasing-and-rearranging) |
@@ -150,4 +154,8 @@
 |  |
 | ------- |
 | [1833-maximum-ice-cream-bars](https://github.com/aman70289/Leetcode-Solution/tree/master/1833-maximum-ice-cream-bars) |
+## Game Theory
+|  |
+| ------- |
+| [1561-maximum-number-of-coins-you-can-get](https://github.com/aman70289/Leetcode-Solution/tree/master/1561-maximum-number-of-coins-you-can-get) |
 <!---LeetCode Topics End-->
