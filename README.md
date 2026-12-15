@@ -28,6 +28,7 @@
 | [2574-left-and-right-sum-differences](https://github.com/aman70289/Leetcode-Solution/tree/master/2574-left-and-right-sum-differences) |
 | [2870-minimum-number-of-operations-to-make-array-empty](https://github.com/aman70289/Leetcode-Solution/tree/master/2870-minimum-number-of-operations-to-make-array-empty) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/aman70289/Leetcode-Solution/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
+| [2971-find-polygon-with-the-largest-perimeter](https://github.com/aman70289/Leetcode-Solution/tree/master/2971-find-polygon-with-the-largest-perimeter) |
 ## Hash Table
 |  |
 | ------- |
@@ -112,6 +113,7 @@
 | [1893-check-if-all-the-integers-in-a-range-are-covered](https://github.com/aman70289/Leetcode-Solution/tree/master/1893-check-if-all-the-integers-in-a-range-are-covered) |
 | [1991-find-the-middle-index-in-array](https://github.com/aman70289/Leetcode-Solution/tree/master/1991-find-the-middle-index-in-array) |
 | [2574-left-and-right-sum-differences](https://github.com/aman70289/Leetcode-Solution/tree/master/2574-left-and-right-sum-differences) |
+| [2971-find-polygon-with-the-largest-perimeter](https://github.com/aman70289/Leetcode-Solution/tree/master/2971-find-polygon-with-the-largest-perimeter) |
 ## Sorting
 |  |
 | ------- |
@@ -121,6 +123,7 @@
 | [1846-maximum-element-after-decreasing-and-rearranging](https://github.com/aman70289/Leetcode-Solution/tree/master/1846-maximum-element-after-decreasing-and-rearranging) |
 | [1921-eliminate-maximum-number-of-monsters](https://github.com/aman70289/Leetcode-Solution/tree/master/1921-eliminate-maximum-number-of-monsters) |
 | [2279-maximum-bags-with-full-capacity-of-rocks](https://github.com/aman70289/Leetcode-Solution/tree/master/2279-maximum-bags-with-full-capacity-of-rocks) |
+| [2971-find-polygon-with-the-largest-perimeter](https://github.com/aman70289/Leetcode-Solution/tree/master/2971-find-polygon-with-the-largest-perimeter) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
@@ -148,6 +151,7 @@
 | [2366-minimum-replacements-to-sort-the-array](https://github.com/aman70289/Leetcode-Solution/tree/master/2366-minimum-replacements-to-sort-the-array) |
 | [2405-optimal-partition-of-string](https://github.com/aman70289/Leetcode-Solution/tree/master/2405-optimal-partition-of-string) |
 | [2870-minimum-number-of-operations-to-make-array-empty](https://github.com/aman70289/Leetcode-Solution/tree/master/2870-minimum-number-of-operations-to-make-array-empty) |
+| [2971-find-polygon-with-the-largest-perimeter](https://github.com/aman70289/Leetcode-Solution/tree/master/2971-find-polygon-with-the-largest-perimeter) |
 ## Counting
 |  |
 | ------- |
@@ -162,4 +166,8 @@
 |  |
 | ------- |
 | [1561-maximum-number-of-coins-you-can-get](https://github.com/aman70289/Leetcode-Solution/tree/master/1561-maximum-number-of-coins-you-can-get) |
+## Polygons
+|  |
+| ------- |
+| [2971-find-polygon-with-the-largest-perimeter](https://github.com/aman70289/Leetcode-Solution/tree/master/2971-find-polygon-with-the-largest-perimeter) |
 <!---LeetCode Topics End-->
