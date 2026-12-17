@@ -15,6 +15,7 @@
 | [1561-maximum-number-of-coins-you-can-get](https://github.com/aman70289/Leetcode-Solution/tree/master/1561-maximum-number-of-coins-you-can-get) |
 | [1578-minimum-time-to-make-rope-colorful](https://github.com/aman70289/Leetcode-Solution/tree/master/1578-minimum-time-to-make-rope-colorful) |
 | [1588-sum-of-all-odd-length-subarrays](https://github.com/aman70289/Leetcode-Solution/tree/master/1588-sum-of-all-odd-length-subarrays) |
+| [1642-furthest-building-you-can-reach](https://github.com/aman70289/Leetcode-Solution/tree/master/1642-furthest-building-you-can-reach) |
 | [1732-find-the-highest-altitude](https://github.com/aman70289/Leetcode-Solution/tree/master/1732-find-the-highest-altitude) |
 | [1833-maximum-ice-cream-bars](https://github.com/aman70289/Leetcode-Solution/tree/master/1833-maximum-ice-cream-bars) |
 | [1846-maximum-element-after-decreasing-and-rearranging](https://github.com/aman70289/Leetcode-Solution/tree/master/1846-maximum-element-after-decreasing-and-rearranging) |
@@ -131,6 +132,7 @@
 |  |
 | ------- |
 | [1094-car-pooling](https://github.com/aman70289/Leetcode-Solution/tree/master/1094-car-pooling) |
+| [1642-furthest-building-you-can-reach](https://github.com/aman70289/Leetcode-Solution/tree/master/1642-furthest-building-you-can-reach) |
 ## Simulation
 |  |
 | ------- |
@@ -146,6 +148,7 @@
 | [1481-least-number-of-unique-integers-after-k-removals](https://github.com/aman70289/Leetcode-Solution/tree/master/1481-least-number-of-unique-integers-after-k-removals) |
 | [1561-maximum-number-of-coins-you-can-get](https://github.com/aman70289/Leetcode-Solution/tree/master/1561-maximum-number-of-coins-you-can-get) |
 | [1578-minimum-time-to-make-rope-colorful](https://github.com/aman70289/Leetcode-Solution/tree/master/1578-minimum-time-to-make-rope-colorful) |
+| [1642-furthest-building-you-can-reach](https://github.com/aman70289/Leetcode-Solution/tree/master/1642-furthest-building-you-can-reach) |
 | [1833-maximum-ice-cream-bars](https://github.com/aman70289/Leetcode-Solution/tree/master/1833-maximum-ice-cream-bars) |
 | [1846-maximum-element-after-decreasing-and-rearranging](https://github.com/aman70289/Leetcode-Solution/tree/master/1846-maximum-element-after-decreasing-and-rearranging) |
 | [1921-eliminate-maximum-number-of-monsters](https://github.com/aman70289/Leetcode-Solution/tree/master/1921-eliminate-maximum-number-of-monsters) |
