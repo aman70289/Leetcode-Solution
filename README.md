@@ -5,6 +5,7 @@
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/aman70289/Leetcode-Solution/tree/master/0001-two-sum) |
+| [0055-jump-game](https://github.com/aman70289/Leetcode-Solution/tree/master/0055-jump-game) |
 | [0063-unique-paths-ii](https://github.com/aman70289/Leetcode-Solution/tree/master/0063-unique-paths-ii) |
 | [0134-gas-station](https://github.com/aman70289/Leetcode-Solution/tree/master/0134-gas-station) |
 | [0560-subarray-sum-equals-k](https://github.com/aman70289/Leetcode-Solution/tree/master/0560-subarray-sum-equals-k) |
@@ -57,6 +58,7 @@
 ## Dynamic Programming
 |  |
 | ------- |
+| [0055-jump-game](https://github.com/aman70289/Leetcode-Solution/tree/master/0055-jump-game) |
 | [0062-unique-paths](https://github.com/aman70289/Leetcode-Solution/tree/master/0062-unique-paths) |
 | [0063-unique-paths-ii](https://github.com/aman70289/Leetcode-Solution/tree/master/0063-unique-paths-ii) |
 | [0131-palindrome-partitioning](https://github.com/aman70289/Leetcode-Solution/tree/master/0131-palindrome-partitioning) |
@@ -141,6 +143,7 @@
 ## Greedy
 |  |
 | ------- |
+| [0055-jump-game](https://github.com/aman70289/Leetcode-Solution/tree/master/0055-jump-game) |
 | [0134-gas-station](https://github.com/aman70289/Leetcode-Solution/tree/master/0134-gas-station) |
 | [0991-broken-calculator](https://github.com/aman70289/Leetcode-Solution/tree/master/0991-broken-calculator) |
 | [1323-maximum-69-number](https://github.com/aman70289/Leetcode-Solution/tree/master/1323-maximum-69-number) |
