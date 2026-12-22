@@ -184,10 +184,12 @@
 ## Depth-First Search
 |  |
 | ------- |
+| [0207-course-schedule](https://github.com/aman70289/Leetcode-Solution/tree/master/0207-course-schedule) |
 | [0547-number-of-provinces](https://github.com/aman70289/Leetcode-Solution/tree/master/0547-number-of-provinces) |
 ## Breadth-First Search
 |  |
 | ------- |
+| [0207-course-schedule](https://github.com/aman70289/Leetcode-Solution/tree/master/0207-course-schedule) |
 | [0547-number-of-provinces](https://github.com/aman70289/Leetcode-Solution/tree/master/0547-number-of-provinces) |
 ## Union-Find
 |  |
@@ -196,5 +198,14 @@
 ## Graph Theory
 |  |
 | ------- |
+| [0207-course-schedule](https://github.com/aman70289/Leetcode-Solution/tree/master/0207-course-schedule) |
 | [0547-number-of-provinces](https://github.com/aman70289/Leetcode-Solution/tree/master/0547-number-of-provinces) |
+## Topological Sort
+|  |
+| ------- |
+| [0207-course-schedule](https://github.com/aman70289/Leetcode-Solution/tree/master/0207-course-schedule) |
+## Directed Acyclic Graph
+|  |
+| ------- |
+| [0207-course-schedule](https://github.com/aman70289/Leetcode-Solution/tree/master/0207-course-schedule) |
 <!---LeetCode Topics End-->
