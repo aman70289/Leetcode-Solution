@@ -181,4 +181,20 @@
 |  |
 | ------- |
 | [2971-find-polygon-with-the-largest-perimeter](https://github.com/aman70289/Leetcode-Solution/tree/master/2971-find-polygon-with-the-largest-perimeter) |
+## Depth-First Search
+|  |
+| ------- |
+| [0547-number-of-provinces](https://github.com/aman70289/Leetcode-Solution/tree/master/0547-number-of-provinces) |
+## Breadth-First Search
+|  |
+| ------- |
+| [0547-number-of-provinces](https://github.com/aman70289/Leetcode-Solution/tree/master/0547-number-of-provinces) |
+## Union-Find
+|  |
+| ------- |
+| [0547-number-of-provinces](https://github.com/aman70289/Leetcode-Solution/tree/master/0547-number-of-provinces) |
+## Graph Theory
+|  |
+| ------- |
+| [0547-number-of-provinces](https://github.com/aman70289/Leetcode-Solution/tree/master/0547-number-of-provinces) |
 <!---LeetCode Topics End-->
