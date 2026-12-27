@@ -56,6 +56,7 @@
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/aman70289/Leetcode-Solution/tree/master/2011-final-value-of-variable-after-performing-operations) |
 | [2131-longest-palindrome-by-concatenating-two-letter-words](https://github.com/aman70289/Leetcode-Solution/tree/master/2131-longest-palindrome-by-concatenating-two-letter-words) |
 | [2405-optimal-partition-of-string](https://github.com/aman70289/Leetcode-Solution/tree/master/2405-optimal-partition-of-string) |
+| [3894-traffic-signal-color](https://github.com/aman70289/Leetcode-Solution/tree/master/3894-traffic-signal-color) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -79,6 +80,7 @@
 | [1561-maximum-number-of-coins-you-can-get](https://github.com/aman70289/Leetcode-Solution/tree/master/1561-maximum-number-of-coins-you-can-get) |
 | [1588-sum-of-all-odd-length-subarrays](https://github.com/aman70289/Leetcode-Solution/tree/master/1588-sum-of-all-odd-length-subarrays) |
 | [2366-minimum-replacements-to-sort-the-array](https://github.com/aman70289/Leetcode-Solution/tree/master/2366-minimum-replacements-to-sort-the-array) |
+| [3894-traffic-signal-color](https://github.com/aman70289/Leetcode-Solution/tree/master/3894-traffic-signal-color) |
 ## Combinatorics
 |  |
 | ------- |
@@ -141,6 +143,7 @@
 | ------- |
 | [1094-car-pooling](https://github.com/aman70289/Leetcode-Solution/tree/master/1094-car-pooling) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/aman70289/Leetcode-Solution/tree/master/2011-final-value-of-variable-after-performing-operations) |
+| [3894-traffic-signal-color](https://github.com/aman70289/Leetcode-Solution/tree/master/3894-traffic-signal-color) |
 ## Greedy
 |  |
 | ------- |
