@@ -37,6 +37,7 @@
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/aman70289/Leetcode-Solution/tree/master/0001-two-sum) |
+| [0383-ransom-note](https://github.com/aman70289/Leetcode-Solution/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/aman70289/Leetcode-Solution/tree/master/0387-first-unique-character-in-a-string) |
 | [0560-subarray-sum-equals-k](https://github.com/aman70289/Leetcode-Solution/tree/master/0560-subarray-sum-equals-k) |
 | [0930-binary-subarrays-with-sum](https://github.com/aman70289/Leetcode-Solution/tree/master/0930-binary-subarrays-with-sum) |
@@ -51,6 +52,7 @@
 |  |
 | ------- |
 | [0131-palindrome-partitioning](https://github.com/aman70289/Leetcode-Solution/tree/master/0131-palindrome-partitioning) |
+| [0383-ransom-note](https://github.com/aman70289/Leetcode-Solution/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/aman70289/Leetcode-Solution/tree/master/0387-first-unique-character-in-a-string) |
 | [1108-defanging-an-ip-address](https://github.com/aman70289/Leetcode-Solution/tree/master/1108-defanging-an-ip-address) |
 | [1312-minimum-insertion-steps-to-make-a-string-palindrome](https://github.com/aman70289/Leetcode-Solution/tree/master/1312-minimum-insertion-steps-to-make-a-string-palindrome) |
@@ -173,6 +175,7 @@
 ## Counting
 |  |
 | ------- |
+| [0383-ransom-note](https://github.com/aman70289/Leetcode-Solution/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/aman70289/Leetcode-Solution/tree/master/0387-first-unique-character-in-a-string) |
 | [1481-least-number-of-unique-integers-after-k-removals](https://github.com/aman70289/Leetcode-Solution/tree/master/1481-least-number-of-unique-integers-after-k-removals) |
 | [2131-longest-palindrome-by-concatenating-two-letter-words](https://github.com/aman70289/Leetcode-Solution/tree/master/2131-longest-palindrome-by-concatenating-two-letter-words) |
