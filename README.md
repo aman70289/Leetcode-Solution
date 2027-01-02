@@ -55,6 +55,7 @@
 | [0131-palindrome-partitioning](https://github.com/aman70289/Leetcode-Solution/tree/master/0131-palindrome-partitioning) |
 | [0383-ransom-note](https://github.com/aman70289/Leetcode-Solution/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/aman70289/Leetcode-Solution/tree/master/0387-first-unique-character-in-a-string) |
+| [0657-robot-return-to-origin](https://github.com/aman70289/Leetcode-Solution/tree/master/0657-robot-return-to-origin) |
 | [1108-defanging-an-ip-address](https://github.com/aman70289/Leetcode-Solution/tree/master/1108-defanging-an-ip-address) |
 | [1312-minimum-insertion-steps-to-make-a-string-palindrome](https://github.com/aman70289/Leetcode-Solution/tree/master/1312-minimum-insertion-steps-to-make-a-string-palindrome) |
 | [1328-break-a-palindrome](https://github.com/aman70289/Leetcode-Solution/tree/master/1328-break-a-palindrome) |
@@ -148,6 +149,7 @@
 ## Simulation
 |  |
 | ------- |
+| [0657-robot-return-to-origin](https://github.com/aman70289/Leetcode-Solution/tree/master/0657-robot-return-to-origin) |
 | [1094-car-pooling](https://github.com/aman70289/Leetcode-Solution/tree/master/1094-car-pooling) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/aman70289/Leetcode-Solution/tree/master/2011-final-value-of-variable-after-performing-operations) |
 | [3894-traffic-signal-color](https://github.com/aman70289/Leetcode-Solution/tree/master/3894-traffic-signal-color) |
